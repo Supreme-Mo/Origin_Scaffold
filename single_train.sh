@@ -1,4 +1,4 @@
-scene='mipnerf360/bicycle'
+scene='tnt/Truck'
 exp_name='baseline'
 voxel_size=0.001
 update_init_factor=16
