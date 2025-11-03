@@ -66,7 +66,7 @@ class GaussianModel:
         self.update_init_factor = update_init_factor
         self.update_hierachy_factor = update_hierachy_factor
         self.use_feat_bank = use_feat_bank
-
+        
         self.appearance_dim = appearance_dim
         self.embedding_appearance = None
         self.ratio = ratio
@@ -89,7 +89,8 @@ class GaussianModel:
         self.offset_denom = torch.empty(0)
 
         self.anchor_demon = torch.empty(0)
-                
+        self._local = torch.empty(0)  # 添加这一行  
+        self.denom = torch.empty(0)   # also 新增  
         self.optimizer = None
         self.percent_dense = 0
         self.spatial_lr_scale = 0
